@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BS / CUPS — Турниры по Brawl Stars</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">BS / CUPS</div>
+  <div class="nav-links">
+    <a href="#tournament">Турнир</a>
+    <a href="#how">Как играть</a>
+    <a href="#prizes">Призы</a>
+    <a href="#group">Группа</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#results">Итоги</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</nav>
+
+<a class="float-cta" href="https://wa.me/996508147520" target="_blank">💬 Написать</a>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow"><span class="dot"></span>ИДУТ РЕГИСТРАЦИИ</div>
+    <h1 class="hero-title">
+      <span class="line1">BS / CUPS</span>
+      <span class="line2">ТУРНИРЫ ПО<br>BRAWL STARS</span>
+    </h1>
+    <p class="hero-sub">Участвуй и побеждай.<br>Уже <strong>35+ игроков</strong>. Честные турниры. Реальные призы.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="https://wa.me/996508147520" target="_blank">🎮 Участвовать</a>
+      <a class="btn-secondary" href="#tournament">↓ Смотреть турниры</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num" id="cnt-players">35+</div><div class="lbl">Игроков</div></div>
+      <div class="stat"><div class="num">100%</div><div class="lbl">Призы</div></div>
+      <div class="stat"><div class="num" id="cnt-tours">12+</div><div class="lbl">Турниров</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛИЖАЙШИЙ ТУРНИР -->
+<section id="tournament">
+  <div class="container reveal">
+    <div class="section-badge">⚡ Ближайший турнир</div>
+    <h2 class="section-title">Записывайся сейчас</h2>
+    <p class="section-sub">Места ограничены — успей до старта</p>
+    <div class="t-card">
+      <div class="t-card-header">
+        <div>
+          <div class="t-name">🏆 SOLO CUP #1</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">Кыргызстан · Аксы · Кербен</div>
+        </div>
+        <div class="live-badge"><span class="live-dot"></span> OPEN</div>
+      </div>
+      <div class="t-body">
+        <div class="t-field"><div class="tf-label">Взнос</div><div class="tf-val">20–50 сом</div></div>
+        <div class="t-field"><div class="tf-label">Режим</div><div class="tf-val" style="font-size:13px;">Solo SD</div></div>
+        <div class="t-field"><div class="tf-label">Игроков</div><div class="tf-val">10</div></div>
+        <div class="t-field"><div class="tf-label">Оплата</div><div class="tf-val" style="font-size:13px;color:var(--neon-green);">МБанк</div></div>
+      </div>
+      <div class="t-prizes">
+        <div class="prize-item"><div class="place">🥇</div><div class="prize-label">1 место</div><div class="prize-val" style="font-size:12px;color:var(--neon-blue);">от участников</div></div>
+        <div class="prize-item"><div class="place">🥈</div><div class="prize-label">2 место</div><div class="prize-val" style="font-size:12px;color:var(--neon-blue);">от участников</div></div>
+        <div class="prize-item"><div class="place">🥉</div><div class="prize-label">3 место</div><div class="prize-val" style="font-size:12px;color:var(--neon-blue);">от участников</div></div>
+      </div>
+      <div style="padding:0 28px 16px;">
+        <div style="background:rgba(0,212,255,0.06);border:1px solid rgba(0,212,255,0.15);border-radius:10px;padding:12px 16px;font-size:13px;color:var(--muted);text-align:center;">
+          💡 Призовой фонд зависит от количества участников. <strong style="color:var(--neon-blue);">Чем больше игроков — тем больше приз!</strong>
+        </div>
+      </div>
+      <div class="t-footer">
+        <div style="background:rgba(0,255,136,0.06);border:1px solid rgba(0,255,136,0.2);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted);text-align:center;margin-bottom:14px;">
+          👥 Если игроков <strong style="color:var(--neon-green);">10/10</strong> — призовой фонд максимальный!
+        </div>
+        <div class="seats-row">
+          <span class="seats-label">Осталось мест:</span>
+          <div class="seats-track"><div class="seats-fill" id="seats-fill" style="width:40%"></div></div>
+          <span class="seats-num" id="seats-left">4 / 10</span>
+        </div>
+        <a class="btn-primary" href="https://wa.me/996508147520" target="_blank" style="width:100%;justify-content:center;">⚡ Занять место</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КАК УЧАСТВОВАТЬ -->
+<section id="how">
+  <div class="container reveal">
+    <div class="section-badge">🎯 Участие</div>
+    <h2 class="section-title">Как участвовать</h2>
+    <p class="section-sub">Всего 4 шага — и ты в игре</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><span class="step-icon">📱</span><div class="step-title">Напиши нам</div><div class="step-desc">Пиши на номер <strong>0508147520</strong> в WhatsApp</div></div>
+      <div class="step"><div class="step-num">2</div><span class="step-icon">💸</span><div class="step-title">Оплати взнос</div><div class="step-desc">20–50 сом через <strong>МБанк</strong>. Оплата = подтверждение места</div></div>
+      <div class="step"><div class="step-num">3</div><span class="step-icon">📋</span><div class="step-title">Получи правила</div><div class="step-desc">Отправим правила и расписание турнира</div></div>
+      <div class="step"><div class="step-num">4</div><span class="step-icon">🎮</span><div class="step-title">Играй и выигрывай</div><div class="step-desc">Покажи результат и получи приз на руки</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРИЗЫ -->
+<section id="prizes">
+  <div class="container reveal">
+    <div class="section-badge">💰 Призовой фонд</div>
+    <h2 class="section-title">BRAWL STARS CUPS<br><span style="font-size:0.6em;color:var(--neon-blue);">в Кыргызстане!</span></h2>
+    <p class="section-sub">Участвуй в турнирах и получай награды за победу 🔥</p>
+
+    <div class="tier">
+      <div class="tier-label green">💰 Взнос 20 сом</div>
+      <div class="tier-body">
+        <div class="tier-place p1"><span class="medal">🥇</span><div class="pinfo"><span class="plabel">1 МЕСТО</span><span class="pval">60 сом</span></div></div>
+        <div class="tier-place p2"><span class="medal">🥈</span><div class="pinfo"><span class="plabel">2 МЕСТО</span><span class="pval">40 сом</span></div></div>
+        <div class="tier-place p3"><span class="medal">🥉</span><div class="pinfo"><span class="plabel">3 МЕСТО</span><span class="pval">30 сом</span></div></div>
+      </div>
+    </div>
+    <div class="tier">
+      <div class="tier-label blue">💰 Взнос 25 сом</div>
+      <div class="tier-body">
+        <div class="tier-place p1"><span class="medal">🥇</span><div class="pinfo"><span class="plabel">1 МЕСТО</span><span class="pval">75 сом</span></div></div>
+        <div class="tier-place p2"><span class="medal">🥈</span><div class="pinfo"><span class="plabel">2 МЕСТО</span><span class="pval">60 сом</span></div></div>
+        <div class="tier-place p3"><span class="medal">🥉</span><div class="pinfo"><span class="plabel">3 МЕСТО</span><span class="pval">50 сом</span></div></div>
+      </div>
+    </div>
+    <div class="tier">
+      <div class="tier-label purple">💰 Взнос 30 сом</div>
+      <div class="tier-body">
+        <div class="tier-place p1"><span class="medal">🥇</span><div class="pinfo"><span class="plabel">1 МЕСТО</span><span class="pval">80 сом</span></div></div>
+        <div class="tier-place p2"><span class="medal">🥈</span><div class="pinfo"><span class="plabel">2 МЕСТО</span><span class="pval">70 сом</span></div></div>
+        <div class="tier-place p3"><span class="medal">🥉</span><div class="pinfo"><span class="plabel">3 МЕСТО</span><span class="pval">60 сом</span></div></div>
+      </div>
+    </div>
+    <div class="tier">
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+        <div class="tier-label yellow" style="margin-bottom:0;">💰 Взнос 40 сом</div>
+        <span class="tier-vip">⭐ VIP ТУРНИР</span>
+      </div>
+      <div class="tier-body" style="border:1px solid rgba(255,214,0,0.15);">
+        <div class="tier-place p1"><span class="medal">🥇</span><div class="pinfo"><span class="plabel">1 МЕСТО</span><span class="pval">120 сом</span></div></div>
+        <div class="tier-place p2"><span class="medal">🥈</span><div class="pinfo"><span class="plabel">2 МЕСТО</span><span class="pval">100 сом</span></div></div>
+        <div class="tier-place p3"><span class="medal">🥉</span><div class="pinfo"><span class="plabel">3 МЕСТО</span><span class="pval">70 сом</span></div></div>
+      </div>
+    </div>
+    <div class="tier" style="margin-bottom:20px;">
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+        <div class="tier-label pink" style="margin-bottom:0;">💰 Взнос 50 сом</div>
+        <span class="tier-vip">⭐ VIP ТУРНИР</span>
+      </div>
+      <div class="tier-body" style="border:1px solid rgba(255,80,150,0.15);">
+        <div class="tier-place p1"><span class="medal">🥇</span><div class="pinfo"><span class="plabel">1 МЕСТО</span><span class="pval">150 сом</span></div></div>
+        <div class="tier-place p2"><span class="medal">🥈</span><div class="pinfo"><span class="plabel">2 МЕСТО</span><span class="pval">120 сом</span></div></div>
+        <div class="tier-place p3"><span class="medal">🥉</span><div class="pinfo"><span class="plabel">3 МЕСТО</span><span class="pval">80 сом</span></div></div>
+      </div>
+    </div>
+    <div class="prize-note">💳 Оплата через <strong>МБанк</strong> · Награды вручаются сразу после финала · <strong style="color:var(--neon-green);">0 задержек</strong></div>
+  </div>
+</section>
+
+<!-- WHATSAPP GROUP -->
+<section id="group" style="background:var(--dark);">
+  <div class="container reveal">
+    <div class="section-badge" style="background:rgba(37,211,102,0.1);border-color:rgba(37,211,102,0.3);color:#25D366;">💬 WhatsApp Группа</div>
+    <h2 class="section-title">ВСТУПАЙ В ЭТУ ГРУППУ!</h2>
+    <p class="section-sub">Будь в курсе всего — карты, баны персонажей, выплаты. Ты сам голосуешь за размер взноса!</p>
+    <div style="background:var(--card);border:1px solid rgba(37,211,102,0.25);border-radius:20px;padding:24px;max-width:480px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div style="width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;">💬</div>
+        <div>
+          <div style="font-family:'Orbitron',monospace;font-weight:900;font-size:16px;color:#fff;">BS / CUPS — KG</div>
+          <div style="font-size:12px;color:rgba(37,211,102,0.8);margin-top:2px;">● Официальная группа</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px;">
+        <div style="display:flex;align-items:center;gap:10px;font-size:14px;"><span style="font-size:20px;">🗳️</span><span>Ты сам голосуешь за размер взноса на следующий турнир</span></div>
+        <div style="display:flex;align-items:center;gap:10px;font-size:14px;"><span style="font-size:20px;">🗺️</span><span>Актуальные карты и баны персонажей каждый турнир</span></div>
+        <div style="display:flex;align-items:center;gap:10px;font-size:14px;"><span style="font-size:20px;">💸</span><span>Результаты турниров — всё прозрачно и честно</span></div>
+        <div style="display:flex;align-items:center;gap:10px;font-size:14px;"><span style="font-size:20px;">📣</span><span>Анонсы новых турниров первым делом в группе</span></div>
+      </div>
+      <a href="https://wa.me/996508147520" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;font-family:'Orbitron',monospace;font-weight:700;font-size:14px;padding:14px 24px;border-radius:12px;text-decoration:none;letter-spacing:1px;box-shadow:0 0 24px rgba(37,211,102,0.4);">
+        💬 Написать организатору
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section id="reviews">
+  <div class="container reveal">
+    <div class="section-badge">💬 Отзывы</div>
+    <h2 class="section-title">Говорят игроки</h2>
+    <p class="section-sub">Реальные слова реальных участников</p>
+    <div class="chat-wrap">
+      <div class="msg" style="animation-delay:0.1s">
+        <div class="avatar" style="background:rgba(0,212,255,0.15);">😎</div>
+        <div><div class="msg-name">Adilet_KG</div><div class="bubble">Очень честный организатор, не скамер! Выиграл 1 место и сразу получил приз 🔥<div class="rating"><span class="star">★★★★★</span></div></div><div class="msg-time">вчера, 18:42</div></div>
+      </div>
+      <div class="msg right" style="animation-delay:0.2s">
+        <div class="avatar" style="background:rgba(168,85,247,0.15);">🎮</div>
+        <div><div class="msg-name" style="text-align:right;color:var(--neon-purple);">ProBrawler99</div><div class="bubble">Всё честно, правила понятные, организация на уровне 👍<div class="rating"><span class="star">★★★★★</span></div></div><div class="msg-time" style="text-align:right;">сегодня, 10:15</div></div>
+      </div>
+      <div class="msg" style="animation-delay:0.3s">
+        <div class="avatar" style="background:rgba(255,214,0,0.15);">🏆</div>
+        <div><div class="msg-name">Bekzod_Brawl</div><div class="bubble">Кайфовый турнир! Сначала сомневался, но всё прошло чётко. Рекомендую 💯<div class="rating"><span class="star">★★★★★</span></div></div><div class="msg-time">2 дня назад</div></div>
+      </div>
+      <div class="msg right" style="animation-delay:0.4s">
+        <div class="avatar" style="background:rgba(0,255,136,0.15);">⚡</div>
+        <div><div class="msg-name" style="text-align:right;color:var(--neon-purple);">StarPlayer_Maks</div><div class="bubble">Очень хорошо. Взнос небольшой, а наград можно получить нормально. Буду играть снова!<div class="rating"><span class="star">★★★★★</span></div></div><div class="msg-time" style="text-align:right;">3 дня назад</div></div>
+      </div>
+      <div class="msg" style="animation-delay:0.5s">
+        <div class="avatar" style="background:rgba(255,107,0,0.15);">🔥</div>
+        <div><div class="msg-name">Aigerim_BS</div><div class="bubble">Первый турнир играла — всё оказалось честно! Награду получил сразу ✅<div class="rating"><span class="star">★★★★★</span></div></div><div class="msg-time">неделю назад</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- РЕЗУЛЬТАТЫ -->
+<section id="results">
+  <div class="container reveal">
+    <div class="section-badge">📊 Итоги</div>
+    <h2 class="section-title">Результаты турниров</h2>
+    <p class="section-sub">Последние выплаченные призы</p>
+    <div style="overflow-x:auto;border-radius:16px;border:1px solid var(--border);">
+      <table class="results-table">
+        <thead><tr><th>#</th><th>Ник</th><th>Место</th><th>Приз</th><th>Турнир</th></tr></thead>
+        <tbody>
+          <tr><td style="color:var(--muted)">1</td><td class="nick">Adilet_KG</td><td><span class="place-badge p1">🥇 1 место</span></td><td class="prize-text">143 сом</td><td style="color:var(--muted);font-size:13px">SOLO CUP #2</td></tr>
+          <tr><td style="color:var(--muted)">2</td><td class="nick">ProBrawler99</td><td><span class="place-badge p2">🥈 2 место</span></td><td class="prize-text">73 сом</td><td style="color:var(--muted);font-size:13px">SOLO CUP #2</td></tr>
+          <tr><td style="color:var(--muted)">3</td><td class="nick">StarPlayer_Maks</td><td><span class="place-badge p3">🥉 3 место</span></td><td class="prize-text">44 сом</td><td style="color:var(--muted);font-size:13px">SOLO CUP #2</td></tr>
+          <tr><td style="color:var(--muted)">4</td><td class="nick">Bekzod_Brawl</td><td><span class="place-badge p1">🥇 1 место</span></td><td class="prize-text">110 сом</td><td style="color:var(--muted);font-size:13px">SOLO CUP #1</td></tr>
+          <tr><td style="color:var(--muted)">5</td><td class="nick">Aigerim_BS</td><td><span class="place-badge p2">🥈 2 место</span></td><td class="prize-text">56 сом</td><td style="color:var(--muted);font-size:13px">SOLO CUP #1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container reveal">
+    <div class="section-badge">❓ Вопросы</div>
+    <h2 class="section-title">Часто спрашивают</h2>
+    <p class="section-sub">Ответы на главные вопросы</p>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">💸 Как оплатить взнос? <span class="arrow">+</span></div><div class="faq-a">Оплата через <strong>МБанк</strong> на номер организатора перед стартом. Без оплаты место не резервируется. Реквизиты получишь в WhatsApp.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">🎮 Можно новичкам? <span class="arrow">+</span></div><div class="faq-a">Да! Турниры открыты для всех уровней. Главное — честная игра и соблюдение правил. Новички тоже выигрывали!</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">⏰ Когда выплачивается приз? <span class="arrow">+</span></div><div class="faq-a">Сразу после окончания турнира и проверки результатов. Обычно в течение 30 минут.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">📵 Что если кто-то напишет с другого аккаунта? <span class="arrow">+</span></div><div class="faq-a">Будь осторожен! Мошенники могут писать и звать в «другие турниры». Играем ТОЛЬКО через эту группу. Не переводи деньги незнакомым людям.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">BS / CUPS</div>
+  <div class="footer-sub">Турниры по Brawl Stars · Кыргызстан · Аксы · Кербен</div>
+  <a class="footer-contact" href="https://wa.me/996508147520" target="_blank">💬 0508 147 520 — Написать в WhatsApp</a>
+  <div class="footer-copy">© 2025 BS / CUPS · Все вопросы только через официальный номер</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
